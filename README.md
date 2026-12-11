@@ -28,7 +28,7 @@ Open `index.html` directly in a browser or start a local static server:
 python -m http.server 8080
 ```
 
-Then visit `http://localhost:8080`.
+Then visit `http://localhost:8080`. The optional `npm run dev` and `npm start` commands serve the same files on loopback port 3000. The legacy client has no npm package dependencies.
 
 ## API configuration
 
