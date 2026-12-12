@@ -2,6 +2,8 @@
 
 Personal and academic web client built with HTML, CSS, and JavaScript for an experimental FastAPI Bitcoin price API.
 
+You can explore the interface without a backend. The original hosted API is offline, so price lookups and predictions require a compatible API.
+
 This repository preserves the original frontend as a record of the project's evolution. The current Next.js and TypeScript client is available at [`Knust06/bitcoin-predictor-web`](https://github.com/Knust06/bitcoin-predictor-web).
 
 ## Features
@@ -38,7 +40,7 @@ The backend URL is defined in `script.js`:
 const apiUrl = "https://bitcoinpreviewer.up.railway.app";
 ```
 
-> This hosted API is no longer online (checked on 2026-10-20). The backend code lives in [`fiap-ml-engineering-tech-challenges/Part-4`](https://github.com/Knust06/fiap-ml-engineering-tech-challenges/tree/main/Part-4).
+> This hosted API is no longer online.
 
 Change this value to use a different API instance. The client consumes:
 
@@ -47,7 +49,7 @@ Change this value to use a different API instance. The client consumes:
 
 ## Project scope
 
-This is a personal and academic project. It is retained as the legacy implementation and is not production software. Professional source code is maintained in private Azure Repos and is not published here.
+This is a personal and academic project. It is retained as the legacy implementation and is not production software.
 
 ## Financial disclaimer
 
